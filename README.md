@@ -40,7 +40,7 @@ After analyzing the data, the recommended top three cities for new store opening
 
 **City 1: Pune**
 1. Average rent per customer is very low,it means customer count also pretty reasonable.  
-2. revenue is high(1258290) among all locations.  
+2. revenue is high(1258k) among all locations.  
 3. Average sales per customer is also high.  
 
 **City 2: Delhi**
